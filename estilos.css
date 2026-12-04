@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap');
+
+@font-face {
+    font-family: 'Friaza Alta';
+    src: url('https://cdn.jsdelivr.net/gh/jrofriaza/identidade-visual-cjf@main/FriazaAlta.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Tipografia geral */
+body {
+    font-family: 'Montserrat', Arial, sans-serif !important;
+}
+
+/* Título original da ActiveSoft */
+form:has([data-testid="unidade"]) h1[class*="Header__HeaderStyled"] {
+    color: #ffffff !important;
+    font-family: 'Montserrat', Arial, sans-serif !important;
+    font-weight: 700 !important;
+}
+
+/* Rótulo da unidade */
+label:has(+ [data-testid="unidade"]) {
+    color: #ffffff !important;
+    font-family: 'Montserrat', Arial, sans-serif !important;
+}
+
+/* Asterisco */
+label:has(+ [data-testid="unidade"]) span {
+    color: #00ff85 !important;
+}
+
+/* Tipografias institucionais */
+.friaza-alta {
+    font-family: 'Friaza Alta', Arial, sans-serif !important;
+    font-weight: 400 !important;
+}
+
+.montserrat {
+    font-family: 'Montserrat', Arial, sans-serif !important;
+}
